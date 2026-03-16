@@ -1,0 +1,1 @@
+ID: 1 Title: aaa Price: 20.0 Author: bbb
